@@ -15,4 +15,9 @@ export class AppController {
     return Math.random();
   }
 
+  @Get('/test')
+  test1() {
+    return ('kfksf');
+  }
+
 }
